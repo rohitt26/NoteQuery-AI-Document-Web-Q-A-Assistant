@@ -1,4 +1,4 @@
-# 🤖 NotebookQuery AI - Document  and Web Q&A Assistant
+# 🤖 NoteQuery AI - Document  and Web Q&A Assistant
 
 An agentic Retrieval-Augmented Generation (RAG) platform built with **FastAPI** and **LangGraph**, featuring real-time streaming responses, a **PostgreSQL + pgvector** vector store, and a modern interactive UI. The platform supports JWT user authentication, threaded conversations with persistent memory via LangGraph Postgres checkpointers, and tool-augmented reasoning across user documents and live web search.
 
